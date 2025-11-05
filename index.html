@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/main.css">
+    <link rel="stylesheet" href="./swiper/swiper-bundle.min.css">
+</head>
+<body>
+    
+
+    <div class="parent">
+        <nav>
+            <div class="items"><a href="">home</a></div>
+            <div class="items"><a href="">about</a></div>
+            <div class="items"><a href="">gallery</a></div>
+            <div class="items"><a href="">contact</a></div>
+        </nav>
+    </div>
+
+    <!-- start swiper -->
+
+     <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide"><img src="./image/2023-Chevrolet-Corvette-Z06-cred.png" alt=""></div>
+      <div class="swiper-slide"><img src="./image/2023-Chevrolet-Corvette-Z06-cred.png" alt=""></div>
+      <div class="swiper-slide"><img src="./image/2023-Chevrolet-Corvette-Z06-cred.png" alt=""></div>
+      <div class="swiper-slide"><img src="./image/2023-Chevrolet-Corvette-Z06-cred.png" alt=""></div>
+     
+    </div>
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-pagination"></div>
+  </div>
+
+<!-- start product -->
+
+<div class="product">
+    <div class="pro">
+        <img src="./image/403168-2023-chevrolet-corvette.png" alt="">
+        <h1>car1</h1>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Recusandae officia repellat qui</p>
+        <a href="">click-more</a>
+    </div>
+    <div class="pro">
+        <img src="./image/403168-2023-chevrolet-corvette.png" alt="">
+        <h1>car1</h1>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Recusandae officia repellat qui</p>
+        <a href="">click-more</a>
+    </div>
+    <div class="pro">
+        <img src="./image/403168-2023-chevrolet-corvette.png" alt="">
+        <h1>car1</h1>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Recusandae officia repellat qui</p>
+        <a href="">click-more</a>
+    </div>
+    <div class="pro">
+        <img src="./image/403168-2023-chevrolet-corvette.png" alt="">
+        <h1>car1</h1>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Recusandae officia repellat qui</p>
+        <a href="">click-more</a>
+    </div>
+</div>
+
+<div class="footer">
+    design by saralashani
+</div>
+
+    <script src="./swiper/swiper-bundle.min.js"></script>
+     <script>
+    var swiper = new Swiper(".mySwiper", {
+      pagination: {
+        el: ".swiper-pagination",
+        type: "fraction",
+      },
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+    });
+  </script>
+</body>
+</html>
